@@ -1,0 +1,12 @@
+epochs: 1000
+batch_size: 8
+lr: 5.0e-4
+weight_decay: 0.03
+warmup_epochs: 20
+label_smoothing: 0.05
+
+patch_size: 4
+embed_dim: 128
+depth: 4
+num_heads: 8
+dropout: 0.1
